@@ -43,7 +43,7 @@ class OpenDocumentCoreConan(ConanFile):
             self.options.rm_safe("fPIC")
 
     def requirements(self):
-        self.requires("pugixml/1.15")
+        self.requires("pugixml/1.16")
         self.requires("cryptopp/8.9.0")
         self.requires("miniz/3.0.2")
         self.requires("nlohmann_json/3.12.0")
