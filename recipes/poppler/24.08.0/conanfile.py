@@ -112,7 +112,7 @@ class PopplerConan(ConanFile):
         # https://gitlab.freedesktop.org/poppler/poppler/-/blob/poppler-22.04.0/splash/SplashFTFont.h#L30
         self.requires("freetype/2.14.1", transitive_headers=True, transitive_libs=True)
         if self.options.get_safe("with_libiconv"):
-            self.requires("libiconv/1.17")
+            self.requires("libiconv/1.19")
         if self.options.fontconfiguration == "fontconfig":
             self.requires("fontconfig/2.15.0-odr")
         if self.options.with_cairo:
@@ -132,7 +132,7 @@ class PopplerConan(ConanFile):
         if self.options.with_libjpeg == "libjpeg":
             self.requires("libjpeg/9f")
         if self.options.with_nss:
-            self.requires("nss/3.93")
+            self.requires("nss/3.119")
         if self.options.with_png:
             self.requires("libpng/[>=1.6.53 <2]")
         if self.options.with_tiff:
@@ -143,10 +143,10 @@ class PopplerConan(ConanFile):
             self.requires("jbig/20160605")
 
         if self.options.splash:
-            self.requires("boost/1.90.0", options={"header_only": True})
+            self.requires("boost/1.93.0", options={"header_only": True})
         if self.options.with_libcurl:
             # https://gitlab.freedesktop.org/poppler/poppler/-/blob/poppler-23.11.0/poppler/CurlCachedFile.h#L18
-            self.requires("libcurl/[>=8.17.0 <9]", transitive_headers=True, transitive_libs=True)
+            self.requires("libcurl/[>=8.24.0 <9]", transitive_headers=True, transitive_libs=True)
         if self.options.with_zlib:
             self.requires("zlib/[>=1.2.11 <2]")
 
